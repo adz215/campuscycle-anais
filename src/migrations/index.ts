@@ -5,6 +5,7 @@ import * as migration_20261004_173034_latest_end from './20261004_173034_latest_
 import * as migration_20261004_205526_booking_request_id from './20261004_205526_booking_request_id';
 import * as migration_20261004_222941_members_area from './20261004_222941_members_area';
 import * as migration_20261209_182131 from './20261209_182131';
+import * as migration_20261210_144939 from './20261210_144939';
 
 export const migrations = [
   {
@@ -40,6 +41,11 @@ export const migrations = [
   {
     up: migration_20261209_182131.up,
     down: migration_20261209_182131.down,
-    name: '20261209_182131'
+    name: '20261209_182131',
+  },
+  {
+    up: migration_20261210_144939.up,
+    down: migration_20261210_144939.down,
+    name: '20261210_144939'
   },
 ];
